@@ -5,7 +5,7 @@
 [![node](https://img.shields.io/node/v/skillswitch?style=flat-square&color=F3F2EE&labelColor=0B0B0D)](package.json)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-F3F2EE?style=flat-square&labelColor=0B0B0D)](CONTRIBUTING.md)
 
-Manage AI CLI skills across Claude Code, Gemini CLI, Codex CLI, Aider, Amp, and Factory Droid — profiles, disable/enable, catalog generation.
+Manage AI CLI skills across Claude Code, Gemini CLI, Codex CLI, Aider, Amp, Factory Droid, and Rovo CLI — profiles, disable/enable, catalog generation.
 
 ## Quick start
 
@@ -24,7 +24,7 @@ Running 100+ Claude Code skills? Your context window is leaking. Claude Code inj
 
 ## What is Skillswitch?
 
-**Skillswitch is a command-line skill manager for AI coding CLIs** — Claude Code, Gemini CLI, Codex CLI, Aider, Amp, and Factory Droid. It disables the skills you're not using so they stop consuming your context window, and lets you snapshot enable/disable sets as named profiles you switch between per project.
+**Skillswitch is a command-line skill manager for AI coding CLIs** — Claude Code, Gemini CLI, Codex CLI, Aider, Amp, Factory Droid, and Rovo CLI. It disables the skills you're not using so they stop consuming your context window, and lets you snapshot enable/disable sets as named profiles you switch between per project.
 
 ### Why Skillswitch
 
@@ -34,7 +34,7 @@ Claude Code injects the name and description of every installed skill into every
 
 - **vs. deleting skills manually** — deleting is destructive and you lose the skill. Skillswitch moves skills to `.disabled/` and restores them on `enable`. Nothing is lost.
 - **vs. editing config by hand** — hand-editing `blocklist.json` or moving files works until you want a *different* set per project. Skillswitch stores profiles and switches the whole set in one command with a `--dry-run` preview.
-- **vs. one-CLI tools** — most helpers target Claude Code only. Skillswitch uses the same commands across six CLIs via `--for <cli>`.
+- **vs. one-CLI tools** — most helpers target Claude Code only. Skillswitch uses the same commands across seven CLIs via `--for <cli>`.
 
 ### When to use Skillswitch
 
@@ -49,7 +49,7 @@ Claude Code injects the name and description of every installed skill into every
 
 **Does it send my data anywhere?** No telemetry, no auth, no network. It only reads and moves local files.
 
-**Which CLIs does it support?** Claude Code, Gemini CLI, Codex CLI, Aider, Amp (Sourcegraph), and Factory Droid. Default target is Claude Code; use `--for <cli>` for the rest.
+**Which CLIs does it support?** Claude Code, Gemini CLI, Codex CLI, Aider, Amp (Sourcegraph), Factory Droid, and Rovo CLI. Default target is Claude Code; use `--for <cli>` for the rest.
 
 **Profiles, catalog and audit currently support Claude Code only.** Other targets are rejected for these commands; list, search, status, disable and enable support the selected CLI.
 
@@ -72,6 +72,7 @@ npx skillswitch <command>
 | Claude Code | `--for claude` (default) | `~/.claude/skills/` + plugins |
 | Gemini CLI | `--for gemini` | `~/.gemini/skills/` + `~/.agents/skills/` |
 | Codex CLI | `--for codex` | `~/.agents/skills/` |
+| [Rovo CLI](https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta) | `--for rovo` | `~/.rovo/skills/` (personal skills only) |
 | Aider | `--for aider` | `~/.aider/skills/` (managed externally) |
 | Amp (Sourcegraph) | `--for amp` | `~/.config/amp/skills/` + `~/.agents/skills/` |
 | Factory Droid | `--for droid` | `~/.factory/droids/` + `~/.factory/commands/` |
