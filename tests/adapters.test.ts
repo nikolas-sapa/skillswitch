@@ -37,6 +37,7 @@ const dirAdapters = [
   { cli: 'gemini', primary: '.gemini/skills', marker: '.gemini' },
   { cli: 'amp', primary: '.config/amp/skills', marker: '.config/amp' },
   { cli: 'codex', primary: '.agents/skills', marker: '.codex' },
+  { cli: 'rovo', primary: '.rovo/skills', marker: '.rovo' },
 ];
 
 for (const { cli, primary, marker } of dirAdapters) {

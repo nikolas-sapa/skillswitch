@@ -3,6 +3,7 @@ import type { CliAdapter } from './types.js';
 import { ClaudeAdapter } from './claude.js';
 import { GeminiAdapter } from './gemini.js';
 import { CodexAdapter } from './codex.js';
+import { RovoAdapter } from './rovo.js';
 import { FactoryAdapter } from './factory.js';
 import { AmpAdapter } from './amp.js';
 import { AiderAdapter } from './aider.js';
@@ -16,6 +17,7 @@ const ADAPTERS: Record<string, (claudeDir?: string) => CliAdapter> = {
   claude: (claudeDir) => new ClaudeAdapter(claudeDir ?? path.join(os.homedir(), '.claude')),
   gemini: () => new GeminiAdapter(),
   codex: () => new CodexAdapter(),
+  rovo: () => new RovoAdapter(),
   droid: () => new FactoryAdapter(),
   amp: () => new AmpAdapter(),
   aider: () => new AiderAdapter(),
