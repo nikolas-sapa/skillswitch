@@ -43,6 +43,14 @@
     "cli",
     "agent"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nikolas-sapa/skillswitch.git"
+  },
+  "homepage": "https://github.com/nikolas-sapa/skillswitch#readme",
+  "bugs": {
+    "url": "https://github.com/nikolas-sapa/skillswitch/issues"
+  },
   "publishConfig": {
     "access": "public"
   }
